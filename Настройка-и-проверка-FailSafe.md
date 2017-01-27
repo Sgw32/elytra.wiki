@@ -11,13 +11,13 @@
 
 1) Зайдите в меню Linkage
 
-![](elytra/wiki/images/failsafe/step1.png)
+![](wiki/images/failsafe/step1.png)
 
 2) Переключитесь на вкладку FAIL SAFE
 
-![](elytra/wiki/images/failsafe/step2.png)
+![](wiki/images/failsafe/step2.png)
 
 3) Настройте посредством органов управления пульта параметры по изображению.
 
-![](elytra/wiki/images/failsafe/step3.png)
+![](wiki/images/failsafe/step3.png)
 
